@@ -87,10 +87,7 @@
             </div>
 
             <div class="actions">
-                <button type="button" class="btn-primary" onclick="showPreview()">Populate Calendar</button>
-                <button type="submit" name="action" value="remove" class="btn-secondary"
-                    onclick="return confirm('Are you sure you want to delete all matching events/duplicates for the selected courses from your calendar?');">Remove
-                    Events</button>
+                <button type="button" class="btn-primary" onclick="showPreview()">Preview & Download Calendar</button>
             </div>
         </form>
     </div>
@@ -151,8 +148,6 @@
 
             courses.forEach(course => {
                 const courseArea = course.getAttribute('data-area');
-                // Display if the course area is in the selected list
-                // If course as no area (e.g. "Unspecified") handled same way
                 if (selectedAreas.includes(courseArea)) {
                     course.style.display = 'flex';
                 } else {
@@ -179,14 +174,7 @@
             for (let [key, value] of entries) {
                 if (key.startsWith('course_') && value === 'on') {
                     hasSelection = true;
-                    const courseName = key.substring(7);
-                    const sectionSelect = document.getElementById(`section_${courseName}`);
-
-                    if (sectionSelect && sectionSelect.value === "") {
-                        alert(`Please select a section for course: ${courseName}`);
-                        sectionSelect.focus();
-                        return;
-                    }
+                    // ... section validation logic if needed
                 }
             }
 
@@ -249,13 +237,8 @@
 
         function submitPopulate() {
             const form = document.getElementById('courseForm');
-            // Create a hidden input for the action
-            const actionInput = document.createElement('input');
-            actionInput.type = 'hidden';
-            actionInput.name = 'action';
-            actionInput.value = 'populate';
-            form.appendChild(actionInput);
-
+            // Change action to download
+            form.action = "{{ url_for('download_ics') }}";
             form.submit();
         }
 
