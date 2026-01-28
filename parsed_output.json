@@ -1,0 +1,1225 @@
+{
+  "total_events": 122,
+  "events": [
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 3",
+      "lecture_number": "3",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 4",
+      "lecture_number": "3",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "2",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "12:00-13:30",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "2",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 1 (+FBE)",
+      "lecture_number": "3",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "16:30-18:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 2",
+      "lecture_number": "3",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "18:15-19:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "TPS & M",
+      "area": "Product",
+      "section": null,
+      "lecture_number": "2",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "20:00-21:30",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "TPS & M",
+      "area": "Product",
+      "section": null,
+      "lecture_number": "1",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "12:00-13:30",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "5",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "5",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "20:00-21:30",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "Managing Intergenerational Conflicts",
+      "area": "FBE",
+      "section": "FBE Students",
+      "lecture_number": "3",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "10:15-11:45",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Managing Intergenerational Conflicts",
+      "area": "FBE",
+      "section": "FBE Students",
+      "lecture_number": "4",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "12:00-13:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "1",
+      "day": "Monday",
+      "date": "2026-01-19",
+      "time": "14:00-16:00",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "Scaling in Enterprises",
+      "area": "Consulting",
+      "section": "Including FBE students",
+      "lecture_number": "4",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "08:30-10:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "Scaling in Enterprises",
+      "area": "Consulting",
+      "section": "Including FBE students",
+      "lecture_number": "5",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "10:15-11:45",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "SMP",
+      "area": "",
+      "section": null,
+      "lecture_number": null,
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "12:00-13:30",
+      "venue": null
+    },
+    {
+      "course": "SCS",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "3",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "14:30-16:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "SCS",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "4",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "16:30-18:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "6",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "18:15-19:45",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "TPS & M",
+      "area": "Product",
+      "section": null,
+      "lecture_number": "3",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "TPS & M",
+      "area": "Product",
+      "section": null,
+      "lecture_number": "4",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "6",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "6",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "16:30-18:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "6",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "18:15-19:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "2",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "09:00-10:00",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "3",
+      "day": "Tuesday",
+      "date": "2026-01-20",
+      "time": "10:15-11:45",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 4",
+      "lecture_number": "4",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 1 (+FBE)",
+      "lecture_number": "4",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "3",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "12:00-13:30",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "3",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 2",
+      "lecture_number": "4",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "16:30-18:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 3",
+      "lecture_number": "4",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "18:15-19:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "TPS & M",
+      "area": "Product",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "20:00-21:30",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "4",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "12:00-13:30",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Wednesday",
+      "date": "2026-01-21",
+      "time": "14:00-16:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "7",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "10:15-11:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "8",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "12:00-13:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "7",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "8",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "16:30-18:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "7",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "12:00-14:00",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "TPS & M",
+      "area": "Product",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "14:30-16:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Managing Intergenerational Conflicts",
+      "area": "FBE",
+      "section": "FBE Students",
+      "lecture_number": "5",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "10:15-11:45",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Managing Intergenerational Conflicts",
+      "area": "FBE",
+      "section": "FBE Students",
+      "lecture_number": "6",
+      "day": "Thursday",
+      "date": "2026-01-22",
+      "time": "12:00-13:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "4",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "10:15-11:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "5",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "12:00-13:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "5",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "4",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "16:30-18:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "5",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "18:15-19:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "8",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "9",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "4",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "12:00-13:30",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "SCS",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "14:30-16:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "SCS",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Friday",
+      "date": "2026-01-23",
+      "time": "16:30-18:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "10",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "11",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Techonology Consulting",
+      "area": "Consulting",
+      "section": null,
+      "lecture_number": "4",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "16:30-18:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "Techonology Consulting",
+      "area": "Consulting",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "18:15-19:45",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "6",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "6",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "16:30-18:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "7",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "18:15-19:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "7",
+      "day": "Saturday",
+      "date": "2026-01-24",
+      "time": "20:00-21:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "12",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FM Lab",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "13",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Techonology Consulting",
+      "area": "Consulting",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "14:00-16:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "SOM",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "1",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "18:15-19:45",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "9",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "10:15-11:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "10",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "12:00-13:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "9",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "10",
+      "day": "Sunday",
+      "date": "2026-01-25",
+      "time": "16:30-18:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "11",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "12:00-13:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "11",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "12:00-14:00",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "5",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "12:00-13:30",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "5",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "Managing Intergenerational Conflicts",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "7",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "10:15-11:45",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Managing Intergenerational Conflicts",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "8",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "12:00-13:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Family Business Succession",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "1",
+      "day": "Tuesday",
+      "date": "2026-01-27",
+      "time": "14:30-16:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 2",
+      "lecture_number": "5",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 3",
+      "lecture_number": "5",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "14:00-16:00",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 4",
+      "lecture_number": "5",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "16:30-18:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "1 (+FBE)",
+      "lecture_number": "5",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "18:15-19:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "12",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "12:00-13:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "12",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "7",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "12:00-13:30",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "7",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "Family Business Succession",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "2",
+      "day": "Wednesday",
+      "date": "2026-01-28",
+      "time": "14:30-16:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Scaling in Enterprises",
+      "area": "Consulting",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Thursday",
+      "date": "2026-01-29",
+      "time": "08:30-10:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "Scaling in Enterprises",
+      "area": "Consulting",
+      "section": null,
+      "lecture_number": "7",
+      "day": "Thursday",
+      "date": "2026-01-29",
+      "time": "10:15-11:45",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "Gen AI Models",
+      "area": "Data Science",
+      "section": null,
+      "lecture_number": "7",
+      "day": "Thursday",
+      "date": "2026-01-29",
+      "time": "09:30-11:30",
+      "venue": "ARR Block AI Lab"
+    },
+    {
+      "course": "SCS",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "7",
+      "day": "Thursday",
+      "date": "2026-01-29",
+      "time": "14:30-16:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "SCS",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "8",
+      "day": "Thursday",
+      "date": "2026-01-29",
+      "time": "16:30-18:00",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "Family Business Succession",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "3",
+      "day": "Thursday",
+      "date": "2026-01-29",
+      "time": "12:00-14:00",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 4",
+      "lecture_number": "6",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 3",
+      "lecture_number": "6",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "10:15-11:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 2",
+      "lecture_number": "6",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "12:00-13:30",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FRA",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "1",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "16:30-18:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FRA",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "2",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "18:15-19:45",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "6",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "AI for Marketing",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "6",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "16:30-18:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "8",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "18:15-19:45",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "8",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "20:00-21:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "Family Business Succession",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "4",
+      "day": "Friday",
+      "date": "2026-01-30",
+      "time": "10:30-12:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "Leadership",
+      "area": "CORE",
+      "section": "SEC 1",
+      "lecture_number": "6",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "08:30-10:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "SOM",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "2",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "10:15-11:45",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "FRA",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "3",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "12:00-13:30",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "FRA",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "4",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "14:30-16:00",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "9",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "14:30-16:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "BAAI",
+      "area": "Data Science & Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "9",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "16:30-18:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "Family Business Succession",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "10:30-12:30",
+      "venue": "Lake Redhills"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "8",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "8",
+      "day": "Saturday",
+      "date": "2026-01-31",
+      "time": "16:30-18:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "FRA",
+      "area": "Finance",
+      "section": null,
+      "lecture_number": "5",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "08:15-10:15",
+      "venue": "Lake Michigan"
+    },
+    {
+      "course": "DTLS",
+      "area": "",
+      "section": "Dr.BALA series",
+      "lecture_number": null,
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "10:30-12:00",
+      "venue": "LM LV"
+    },
+    {
+      "course": "SOM",
+      "area": "Operations",
+      "section": null,
+      "lecture_number": "3",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "12:15-13:45",
+      "venue": "Lake Erie"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 2",
+      "lecture_number": "9",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "14:30-16:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "CB",
+      "area": "Marketing",
+      "section": "SEC 1",
+      "lecture_number": "9",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "16:30-18:00",
+      "venue": "Lake Ontario"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 1",
+      "lecture_number": "13",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "14:30-16:30",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "PS & A",
+      "area": "Business Analytics",
+      "section": "SEC 2",
+      "lecture_number": "13",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "17:00-19:00",
+      "venue": "Sankaran Hall"
+    },
+    {
+      "course": "Family Business Succession",
+      "area": "FBE",
+      "section": null,
+      "lecture_number": "6",
+      "day": "Sunday",
+      "date": "2026-02-01",
+      "time": "14:30-16:30",
+      "venue": "Lake Redhills"
+    }
+  ]
+}

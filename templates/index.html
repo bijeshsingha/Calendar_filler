@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Calendar Populator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Course Calendar Populator</h1>
+            <p>Select your courses and start date to populate your Google Calendar.</p>
+        </header>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <div class="flashes">
+            {% for category, message in messages %}
+            <div class="alert {{ category }}">{{ message }}</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% endwith %}
+
+        <form action="{{ url_for('handle_calendar_action') }}" method="POST" id="courseForm">
+            <!-- Date selection removed as dates are provided in the data -->
+
+            <!-- Area Filter (Multi-Select) -->
+            <div class="filter-section">
+                <label>Filter by Area:</label>
+                <div class="area-checkboxes">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="selectAllAreas" checked onchange="toggleAllAreas(this)">
+                        <span class="checkmark"></span>
+                        <span class="area-label">Select All</span>
+                    </label>
+                    <div class="area-list-container">
+                        {% for area in areas %}
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="area_filter" value="{{ area }}" checked
+                                onchange="filterCourses()">
+                            <span class="checkmark"></span>
+                            <span class="area-label">{{ area }}</span>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-list">
+                <h2>Select Courses</h2>
+                {% if courses %}
+                {% for course in courses %}
+                <div class="course-item" data-area="{{ course.area }}">
+                    <div class="course-header">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="course_{{ course.name }}" id="cb_{{ loop.index }}">
+                            <span class="checkmark"></span>
+                            <span class="course-name">{{ course.name }} <span class="area-badge">({{ course.area
+                                    }})</span></span>
+                        </label>
+                    </div>
+                    <div class="course-options">
+                        {% if course.sections|length == 1 and course.sections[0] == 'No Section' %}
+                        <!-- No dropdown needed for courses with no explicit sections -->
+                        {% else %}
+                        <label for="section_{{ course.name }}">Section:</label>
+                        <select name="section_{{ course.name }}" id="section_{{ course.name }}">
+                            {% if course.sections|length > 1 %}
+                            <option value="" disabled selected>Select Section</option>
+                            {% endif %}
+                            {% for section in course.sections %}
+                            <option value="{{ section }}">{{ section }}</option>
+                            {% endfor %}
+                        </select>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endfor %}
+                {% else %}
+                <p class="no-data">No courses found in parsed_output.json</p>
+                {% endif %}
+            </div>
+
+            <div class="actions">
+                <button type="button" class="btn-primary" onclick="showPreview()">Populate Calendar</button>
+                <button type="submit" name="action" value="remove" class="btn-secondary"
+                    onclick="return confirm('Are you sure you want to delete all matching events/duplicates for the selected courses from your calendar?');">Remove
+                    Events</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Preview Modal -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closePreview()">&times;</span>
+            <h2>Preview Events</h2>
+            <div id="previewLoading">Calculating events...</div>
+            <div id="previewTableContainer" style="display:none;">
+                <p>The following <span id="eventCount">0</span> events will be added to your calendar:</p>
+                <div class="table-responsive">
+                    <table class="preview-table">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Venue</th>
+                            </tr>
+                        </thead>
+                        <tbody id="previewTableBody">
+                            <!-- Rows will be added here -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-secondary" onclick="closePreview()">Cancel</button>
+                    <button class="btn-primary" onclick="submitPopulate()">Confirm & Populate</button>
+                </div>
+            </div>
+            <div id="previewError" class="error-text" style="display:none;"></div>
+        </div>
+    </div>
+
+    <script>
+        function filterCourses() {
+            const areaCheckboxes = document.querySelectorAll('input[name="area_filter"]');
+            const selectedAreas = Array.from(areaCheckboxes)
+                .filter(cb => cb.checked)
+                .map(cb => cb.value);
+
+            // Update Select All checkbox state
+            const selectAllCb = document.getElementById('selectAllAreas');
+            if (selectedAreas.length === areaCheckboxes.length) {
+                selectAllCb.checked = true;
+                selectAllCb.indeterminate = false;
+            } else if (selectedAreas.length === 0) {
+                selectAllCb.checked = false;
+                selectAllCb.indeterminate = false;
+            } else {
+                selectAllCb.checked = false;
+                selectAllCb.indeterminate = true;
+            }
+
+            const courses = document.querySelectorAll('.course-item');
+
+            courses.forEach(course => {
+                const courseArea = course.getAttribute('data-area');
+                // Display if the course area is in the selected list
+                // If course as no area (e.g. "Unspecified") handled same way
+                if (selectedAreas.includes(courseArea)) {
+                    course.style.display = 'flex';
+                } else {
+                    course.style.display = 'none';
+                }
+            });
+        }
+
+        function toggleAllAreas(source) {
+            const checkboxes = document.querySelectorAll('input[name="area_filter"]');
+            checkboxes.forEach(cb => {
+                cb.checked = source.checked;
+            });
+            filterCourses();
+        }
+        function showPreview() {
+            const form = document.getElementById('courseForm');
+            const formData = new FormData(form);
+
+            // Basic validation
+            let hasSelection = false;
+            const entries = Array.from(formData.entries());
+
+            for (let [key, value] of entries) {
+                if (key.startsWith('course_') && value === 'on') {
+                    hasSelection = true;
+                    const courseName = key.substring(7);
+                    const sectionSelect = document.getElementById(`section_${courseName}`);
+
+                    if (sectionSelect && sectionSelect.value === "") {
+                        alert(`Please select a section for course: ${courseName}`);
+                        sectionSelect.focus();
+                        return;
+                    }
+                }
+            }
+
+            if (!hasSelection) {
+                alert("Please select at least one course.");
+                return;
+            }
+
+            // Show Modal
+            const modal = document.getElementById('previewModal');
+            const loading = document.getElementById('previewLoading');
+            const tableContainer = document.getElementById('previewTableContainer');
+            const errorDiv = document.getElementById('previewError');
+
+            modal.style.display = "block";
+            loading.style.display = "block";
+            tableContainer.style.display = "none";
+            errorDiv.style.display = "none";
+
+            // Fetch Preview Data
+            fetch("{{ url_for('preview_events') }}", {
+                method: "POST",
+                body: formData
+            })
+                .then(response => response.json())
+                .then(data => {
+                    loading.style.display = "none";
+                    if (data.error) {
+                        errorDiv.textContent = data.error;
+                        errorDiv.style.display = "block";
+                    } else {
+                        const tbody = document.getElementById('previewTableBody');
+                        tbody.innerHTML = "";
+                        document.getElementById('eventCount').textContent = data.events.length;
+
+                        data.events.forEach(event => {
+                            const row = `<tr>
+                            <td>${event.summary}</td>
+                            <td>${event.date}</td>
+                            <td>${event.time}</td>
+                            <td>${event.venue || 'N/A'}</td>
+                        </tr>`;
+                            tbody.innerHTML += row;
+                        });
+
+                        tableContainer.style.display = "block";
+                    }
+                })
+                .catch(error => {
+                    loading.style.display = "none";
+                    errorDiv.textContent = "An error occurred fetching preview.";
+                    errorDiv.style.display = "block";
+                    console.error('Error:', error);
+                });
+        }
+
+        function closePreview() {
+            document.getElementById('previewModal').style.display = "none";
+        }
+
+        function submitPopulate() {
+            const form = document.getElementById('courseForm');
+            // Create a hidden input for the action
+            const actionInput = document.createElement('input');
+            actionInput.type = 'hidden';
+            actionInput.name = 'action';
+            actionInput.value = 'populate';
+            form.appendChild(actionInput);
+
+            form.submit();
+        }
+
+        // Close modal if clicked outside
+        window.onclick = function (event) {
+            const modal = document.getElementById('previewModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

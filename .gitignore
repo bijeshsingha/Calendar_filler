@@ -1,0 +1,7 @@
+.vercel
+client_secret.json
+token.json
+__pycache__/
+*.pyc
+.env
+.DS_Store
